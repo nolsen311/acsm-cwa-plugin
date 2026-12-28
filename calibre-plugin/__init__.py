@@ -173,6 +173,12 @@ class ACSMInput(FileTypePlugin):
             raise
             
 
+    def cli_main(self, args):
+        # calibre-debug -r "ACSM Input" -- <command>, see cli.py. args[0] is the plugin's name.
+        from . import cli, prefs
+        account_folder = prefs.ACSMInput_Prefs()["path_to_account_data"]
+        sys.exit(cli.main(args[1:], account_folder, config_dir))
+
     def is_customizable(self):
         return True
 

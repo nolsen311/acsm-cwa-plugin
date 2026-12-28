@@ -1,6 +1,6 @@
 # acsm-cwa-plugin
 
-A copy of [Leseratte10/acsm-calibre-plugin](https://github.com/Leseratte10/acsm-calibre-plugin) (GPL-3.0), taken at commit b4441b5 as a starting point for work with [Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated). No code has been changed yet. See [docs/STUDY.md](docs/STUDY.md). The upstream README follows.
+A copy of [Leseratte10/acsm-calibre-plugin](https://github.com/Leseratte10/acsm-calibre-plugin) (GPL-3.0), taken at commit b4441b5 as a starting point for work with [Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated). It adds command line activation for servers without a desktop: see [docs/HEADLESS.md](docs/HEADLESS.md), and [docs/STUDY.md](docs/STUDY.md) for how the plugin works. The upstream README follows.
 
 ---
 

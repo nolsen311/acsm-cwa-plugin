@@ -26,6 +26,7 @@ from test_adobe_requests import TestAdobeRequests
 from test_pdf_format import TestPDFFormat
 from test_plugin_interface import TestPluginInterface
 from test_adobe_hashing import TestAdobeHashing
+from test_cli import TestCLI
 
 last_test_class = None
 

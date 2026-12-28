@@ -35,6 +35,8 @@ CWA already supports this plugin, so no port is needed to get imports working.
 
 ## The gap: authorizing without a desktop
 
+Now covered by the commands in [HEADLESS.md](HEADLESS.md). The notes below are from before that.
+
 `register_ByteBooks_account.py` already signs in from a terminal and writes
 `activation.xml`, `device.xml` and `devicesalt` into the current folder. Upstream's
 README says these match the files in `plugins/ACSMInput/account`. So a server-only

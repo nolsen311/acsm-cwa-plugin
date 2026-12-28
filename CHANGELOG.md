@@ -2,6 +2,8 @@
 
 ## In development
 
+- Add activation commands for servers without a desktop (`calibre-debug -r "ACSM Input" -- ...`).
+
 - Fix wrong deauthentication key combination displayed on MacOS.
 - Fix PDF xref stream always using 8-byte offsets even when not necessary (fixes #199).
 
