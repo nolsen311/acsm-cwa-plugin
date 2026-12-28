@@ -1,0 +1,13 @@
+*.pyc
+__pycache__
+.coverage
+
+/calibre-plugin/keyextract/*.exe
+/calibre-plugin/customcrypto/readme_internal.md
+/calibre-plugin.zip
+/devel
+/deps
+/releases
+/adobe_account_backup*.zip
+/bytebooks_account_backup*.zip
+
